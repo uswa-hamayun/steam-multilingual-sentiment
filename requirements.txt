@@ -1,0 +1,12 @@
+requests
+pandas
+numpy
+scikit-learn
+nltk
+langdetect
+emoji
+matplotlib
+joblib
+PyQt5
+PyQtWebEngine
+notebook
